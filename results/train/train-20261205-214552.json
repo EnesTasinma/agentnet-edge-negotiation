@@ -1,0 +1,272 @@
+{
+  "base": {
+    "policy": "negotiate",
+    "clients": 4,
+    "tasks_per_client": 20,
+    "interval_ms": 500.0,
+    "arrival": "bursty",
+    "burst_size": 4,
+    "deadline_ms": 500.0,
+    "payload_bytes": 40000,
+    "payload_cv": 0.4,
+    "local_ms": 280.0,
+    "edge_capacity": 2,
+    "edge_compute_ms": 90.0,
+    "edge_max_queue": 16,
+    "edge_interference": 0.35,
+    "ml_model": "",
+    "offer_valid_ms": 300.0,
+    "cloud_capacity": 16,
+    "cloud_compute_ms": 60.0,
+    "cloud_backhaul_ms": 60.0,
+    "rtt_ms": 40.0,
+    "up_mbps": 12.0,
+    "down_mbps": 40.0,
+    "jitter_ms": 5.0,
+    "loss": 0.0,
+    "up_trace": "traces/TMobile-LTE-short.up",
+    "down_trace": "traces/TMobile-LTE-short.down",
+    "cap_interval_ms": 500.0,
+    "seed": 0,
+    "label": ""
+  },
+  "trials": [
+    {
+      "policy": "edge",
+      "clients": 6,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "submits": 120,
+          "admitted": 120,
+          "completed": 97,
+          "cancels": 29,
+          "late_results": 13,
+          "cancelled_before_start": 10,
+          "max_queue_seen": 11
+        },
+        "cloud": {
+          "max_queue_seen": 0
+        },
+        "duration_s": 16.07
+      }
+    },
+    {
+      "policy": "heuristic",
+      "clients": 6,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "submits": 104,
+          "admitted": 104,
+          "completed": 85,
+          "cancels": 24,
+          "late_results": 12,
+          "cancelled_before_start": 7,
+          "max_queue_seen": 11
+        },
+        "cloud": {
+          "submits": 11,
+          "admitted": 11,
+          "completed": 11,
+          "max_queue_seen": 1
+        },
+        "duration_s": 18.1
+      }
+    },
+    {
+      "policy": "negotiate",
+      "clients": 6,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "requests": 120,
+          "offers_expired_unused": 19,
+          "offers": 120,
+          "commits": 101,
+          "admitted": 98,
+          "completed": 95,
+          "reject_commit_deadline": 2,
+          "reject_offer_expired": 1,
+          "cancels": 3,
+          "late_results": 3,
+          "max_queue_seen": 5
+        },
+        "cloud": {
+          "requests": 120,
+          "offers_expired_unused": 112,
+          "offers": 120,
+          "commits": 4,
+          "reject_commit_deadline": 1,
+          "admitted": 2,
+          "completed": 2,
+          "reject_offer_expired": 1,
+          "max_queue_seen": 1
+        },
+        "duration_s": 18.23
+      }
+    },
+    {
+      "policy": "edge",
+      "clients": 12,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "submits": 219,
+          "admitted": 216,
+          "completed": 139,
+          "cancels": 110,
+          "late_results": 40,
+          "cancelled_before_start": 37,
+          "reject_submit_queue_full": 3,
+          "max_queue_seen": 16
+        },
+        "cloud": {
+          "max_queue_seen": 0
+        },
+        "duration_s": 16.96
+      }
+    },
+    {
+      "policy": "heuristic",
+      "clients": 12,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "submits": 130,
+          "admitted": 130,
+          "completed": 107,
+          "cancels": 39,
+          "late_results": 18,
+          "cancelled_before_start": 5,
+          "max_queue_seen": 9
+        },
+        "cloud": {
+          "submits": 61,
+          "admitted": 61,
+          "completed": 61,
+          "cancels": 7,
+          "max_queue_seen": 1
+        },
+        "duration_s": 17.9
+      }
+    },
+    {
+      "policy": "negotiate",
+      "clients": 12,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "requests": 240,
+          "offers_expired_unused": 68,
+          "offers": 232,
+          "commits": 169,
+          "admitted": 143,
+          "completed": 125,
+          "reject_offer_expired": 13,
+          "reject_commit_deadline": 13,
+          "cancels": 29,
+          "late_results": 15,
+          "cancelled_before_start": 3,
+          "reject_deadline": 8,
+          "max_queue_seen": 8
+        },
+        "cloud": {
+          "requests": 240,
+          "offers_expired_unused": 211,
+          "offers": 237,
+          "commits": 23,
+          "admitted": 9,
+          "reject_offer_expired": 8,
+          "completed": 9,
+          "reject_commit_deadline": 6,
+          "reject_deadline": 3,
+          "cancels": 6,
+          "max_queue_seen": 1
+        },
+        "duration_s": 14.62
+      }
+    },
+    {
+      "policy": "edge",
+      "clients": 16,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "submits": 294,
+          "admitted": 273,
+          "completed": 143,
+          "cancels": 170,
+          "late_results": 60,
+          "cancelled_before_start": 70,
+          "reject_submit_queue_full": 21,
+          "max_queue_seen": 16
+        },
+        "cloud": {
+          "max_queue_seen": 0
+        },
+        "duration_s": 17.82
+      }
+    },
+    {
+      "policy": "heuristic",
+      "clients": 16,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "submits": 179,
+          "admitted": 179,
+          "completed": 150,
+          "cancels": 47,
+          "late_results": 18,
+          "cancelled_before_start": 11,
+          "max_queue_seen": 11
+        },
+        "cloud": {
+          "submits": 84,
+          "admitted": 84,
+          "completed": 84,
+          "cancels": 7,
+          "max_queue_seen": 1
+        },
+        "duration_s": 20.45
+      }
+    },
+    {
+      "policy": "negotiate",
+      "clients": 16,
+      "seed": 101,
+      "servers": {
+        "edge": {
+          "requests": 312,
+          "offers_expired_unused": 96,
+          "offers": 305,
+          "commits": 216,
+          "admitted": 191,
+          "completed": 165,
+          "reject_offer_expired": 16,
+          "cancels": 51,
+          "late_results": 22,
+          "reject_deadline": 7,
+          "reject_commit_deadline": 9,
+          "cancelled_before_start": 4,
+          "max_queue_seen": 8
+        },
+        "cloud": {
+          "requests": 311,
+          "offers_expired_unused": 267,
+          "offers": 310,
+          "commits": 39,
+          "reject_offer_expired": 6,
+          "admitted": 26,
+          "completed": 26,
+          "reject_commit_deadline": 7,
+          "reject_deadline": 1,
+          "cancels": 6,
+          "max_queue_seen": 1
+        },
+        "duration_s": 24.21
+      }
+    }
+  ]
+}

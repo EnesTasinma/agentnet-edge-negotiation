@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+logs/
+# Regenerate with: python3 -m agentnet train results/train/*-samples.csv
+models/*.pkl
