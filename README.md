@@ -1,7 +1,6 @@
 # agentnet: negotiation between AI agents at the mobile edge
 
-> Network-Aware Application-Layer Coordination for AI Agents in Mobile Edge Networks.
-> CSE 476/575 Mobile Communication Networks (Gebze Technical University), Fall 2026 course project.
+> A research prototype of a deadline-aware coordination protocol for AI agents at the mobile edge.
 
 ![Deadline misses and p95 latency vs. number of agents](figures/fig_contention.png)
 
@@ -30,7 +29,6 @@ numbers as a study of protocol behaviour, not as measurements of a deployed syst
 
 The code uses only the Python standard library (about 1,600 lines).
 
-Authors: Ahmet Burak Çelebi, Emirhan Çalışkan, Hamdi Enes.
 
 Independent mobile agents own image-classification tasks with deadlines. Edge and cloud
 agents own limited compute capacity. Instead of simply submitting work, agents negotiate
@@ -61,7 +59,7 @@ Everything in one terminal (edge + cloud + 3 mobile agents, verbose message log)
 python3 -m agentnet demo --policy negotiate --clients 3 --tasks 3
 ```
 
-Separate processes, e.g. for the live demo in the presentation:
+Separate processes, e.g. for a live demo:
 
 ```bash
 # terminal 1
